@@ -3,7 +3,7 @@
 
 国内用户（推荐）
 百度网盘：
-https://pan.baidu.com/s/1MZiZxPbiS2mbj3tOlbYwAw?pwd=mq8q
+https://pan.baidu.com/s/1pXdlKJ9-2fdkzja0kX05Gg?pwd=c9vn
 Windows用户：
 1 下载 zip
 2 解压
