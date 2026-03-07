@@ -5,10 +5,10 @@
 百度网盘：
 https://pan.baidu.com/s/1sXOCwBWp2vpQTYA2U6kxcw?pwd=i24v
 Windows用户：
-
 1 下载 zip
 2 解压
 3 双击 启动微信人生.bat
+
 国际用户
 GitHub Release：
 https://github.com/ohahouhui/weixin-life-/releases
