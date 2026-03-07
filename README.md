@@ -1,5 +1,13 @@
 # Weixin Life | 微信人生
-Download: https://github.com/ohahouhui/weixin-life-/releases
+## 下载 Download
+
+国内用户（推荐）
+百度网盘：
+https://pan.baidu.com/s/1sXOCwBWp2vpQTYA2U6kxcw?pwd=i24v
+
+国际用户
+GitHub Release：
+https://github.com/ohahouhui/weixin-life-/releases
 
 AI reads your WeChat Moments and generates a cinematic life report.
 
