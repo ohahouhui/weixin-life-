@@ -3,8 +3,8 @@
 
 国内用户（推荐）
 百度网盘：
-https://pan.baidu.com/s/1pXdlKJ9-2fdkzja0kX05Gg?pwd=c9vn
-Windows用户：
+https:// https://pan.baidu.com/s/1RoGJePyy_vXKwC7zJGNbPA?pwd=bqqd
+用户：
 1 下载 zip
 2 解压
 3 双击 启动微信人生.bat
